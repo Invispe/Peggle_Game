@@ -1,2 +1,2 @@
 #Peggle game
-Dit is een peggle game
+Dit is NIET een peggle game
